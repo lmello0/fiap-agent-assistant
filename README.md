@@ -1,4 +1,4 @@
-# fiap-pos-tech-summary
+# fiap-agent-assistant
 
 Extrai o conteúdo da **sua** Pos-Tech FIAP (texto dos e-books, transcrições dos vídeos e Tech Challenge) para Markdown local. Depois, usa agentes de IA para dizer **o que aprofundar, o que só passar o olho e quais aulas assistir**.
 
@@ -20,7 +20,8 @@ fiap-extract sync  →  data/content/fase-N/*.md  →  skills do agente  →  da
 Precisa do [uv](https://docs.astral.sh/uv/), que instala o Python sozinho, e de Chrome ou Edge instalado.
 
 ```bash
-git clone <este repo> && cd fiap-pos-tech-summary
+git clone https://github.com/lmello0/fiap-agent-assistant.git
+cd fiap-agent-assistant
 uv sync
 ```
 

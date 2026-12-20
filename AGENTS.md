@@ -1,4 +1,4 @@
-# fiap-pos-tech-summary
+# fiap-agent-assistant
 
 Turns a student's own FIAP Pos-Tech course into local Markdown, then uses agent skills to tell the student what to study deeply, what to skim and which lessons to watch.
 
