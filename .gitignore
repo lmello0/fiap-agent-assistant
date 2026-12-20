@@ -1,0 +1,10 @@
+# Course content is FIAP's property: never commit it.
+data/
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+dist/
