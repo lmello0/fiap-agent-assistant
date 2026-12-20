@@ -19,7 +19,7 @@ Read `tech-challenge.md` in full. Write the list of concrete requirements, one l
 
 ## 2. Analyse each lesson
 
-Write one note per lesson to `<data>/guides/.work/fase-N/<lesson-file-name>`. Skip any lesson whose note is newer than its content file, so the work can resume where it stopped. If your agent can run subagents, give each one a discipline. Each subagent reads the lesson files in full, along with `_tc.md` and the profile section.
+Write one note per lesson to `<data>/guides/.work/fase-N/<NN-disciplina>/<lesson-file-name>`, mirroring the content tree (lesson file names repeat across disciplines). Skip any lesson whose note is newer than its content file, so the work can resume where it stopped. If your agent can run subagents, give each one a discipline. Each subagent reads the lesson files in full, along with `_tc.md` and the profile section.
 
 A lesson note contains:
 
@@ -32,6 +32,7 @@ A lesson note contains:
 - Veredito: 🔴 aprofundar | 🟡 saber que existe | ⚪ pular — <reason>
 - Assistir: sim | só trechos | só o PDF | não
 - Trechos: <video N [hh:mm:ss–hh:mm:ss] what is there> (hands-on demos, content missing from the e-book)
+- Tempo: <total video min> min total, <recommended min> min recomendado
 - Além do curso: <1–3 concrete external references for 🔴 topics (official docs, a book chapter, a known article)>
 ```
 
