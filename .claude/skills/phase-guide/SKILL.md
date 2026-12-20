@@ -60,6 +60,11 @@ gerado_em: YYYY-MM-DD
 ## TL;DR
 <5 lines: what the phase teaches, where the effort goes, how many hours of video to watch vs. total>
 
+| Vídeo | 1x | 1.25x | 1.5x | 2x |
+|---|---|---|---|---|
+| Recomendado | | | | |
+| Total | | | | |
+
 ## Aulas
 | Disciplina | Aula | Veredito | Motivo | Assistir |
 |---|---|---|---|---|
@@ -75,4 +80,4 @@ Por quê · O que estudar (curso + além do curso) · Perguntas de entrevista (3
 <5–10 questions that let the student confirm the ⚪ verdicts are safe to skip>
 ```
 
-Link every lesson to its content file with a path relative to the guide. Done when every lesson appears in the table and every TC requirement appears in the map. Finish by telling the student the watch time the guide saves (total video minus recommended video).
+Link every lesson to its content file with a path relative to the guide. Done when every lesson appears in the table and every TC requirement appears in the map. Finish by telling the student the watch time the guide saves (total video minus recommended video) and the recommended watch time at 1.25x, 1.5x and 2x (minutes divided by the speed).

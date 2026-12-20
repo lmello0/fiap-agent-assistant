@@ -15,6 +15,8 @@ Turns a student's own FIAP Pos-Tech course into local Markdown, then uses agent 
 <data>/manifest.json                           sync state; phase:N.last_change says when content last changed
 <data>/profile.md                              student knowledge profile (written by interview-student)
 <data>/guides/fase-N.md                        study guide (written by phase-guide)
+<data>/plans/fase-N.order.yaml                 study order, deep-dive topics, TC milestones (written by study-plan, hand-editable)
+<data>/plans/fase-N.md, .ics                   day-by-day checklist and calendar (written by `fiap-extract plan`)
 ```
 
 Every lesson's e-book follows the same sections: `O QUE VEM POR AÍ?` (intro), `HANDS ON` (practice), `SAIBA MAIS` (the theory body), `MERCADO, CASES E TENDÊNCIAS`, `O QUE VOCÊ VIU NESTA AULA?` (recap, the cheapest way to learn what a lesson covers) and `REFERÊNCIAS`.
@@ -28,6 +30,7 @@ Write every output for the student in **pt-BR**.
 - `.claude/skills/interview-student/SKILL.md`: interview the student to build or update `profile.md` for a phase.
 - `.claude/skills/phase-guide/SKILL.md`: write or refresh the study guide for a phase.
 - `.claude/skills/ask-course/SKILL.md`: answer a question about the course content with citations to lessons and timestamps.
+- `.claude/skills/study-plan/SKILL.md`: build or replan a day-by-day study plan from a guide, given minutes per day and/or a deadline. Dates and totals come from `fiap-extract plan`, never from mental arithmetic.
 
 ## Development
 

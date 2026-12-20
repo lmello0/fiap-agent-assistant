@@ -32,6 +32,7 @@ uv run fiap-extract login                      # abre o navegador; você loga no
 uv run fiap-extract phases --course "<URL do curso>"   # só na 1ª vez, ex.: https://on.fiap.com.br/local/conteudocurso/?courseid=12345
 uv run fiap-extract sync --fase 3              # baixa e converte a fase 3
 uv run fiap-extract sync --all                 # todas as fases liberadas
+uv run fiap-extract plan --fase 3 --minutos-dia 60 --ate 2027-01-15 --velocidade 1.5   # plano de estudos (depois do guia)
 ```
 
 - Se a sessão expirar, rode `login` de novo.
@@ -57,8 +58,9 @@ O repo traz as skills em `.claude/skills/` e um `AGENTS.md`. O Claude Code recon
 | `interview-student` | Entrevista técnica sobre os tópicos da fase e gera `data/profile.md` (nível 0–3 por tópico, com evidência) |
 | `phase-guide` | Gera `data/guides/fase-N.md`: veredito por aula (🔴 aprofundar / 🟡 saber que existe / ⚪ pular), trechos de vídeo que valem a pena, mapa do Tech Challenge e autoavaliação |
 | `ask-course` | Responde dúvidas citando a aula e o timestamp do vídeo |
+| `study-plan` | Monta o plano dia a dia (`data/plans/fase-N.md` + `.ics`) com o tempo por dia e/ou a data-limite, considerando a velocidade dos vídeos (1x, 1.25x, 1.5x, 2x); replaneja a partir das caixas marcadas |
 
-Fluxo sugerido: `sync` → `interview-student` → `phase-guide` → `ask-course` sempre que precisar.
+Fluxo sugerido: `sync` → `interview-student` → `phase-guide` → `study-plan` → `ask-course` sempre que precisar.
 
 A prioridade dos vereditos é **Tech Challenge > mercado e entrevistas > suas lacunas**.
 
